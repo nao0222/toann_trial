@@ -1,0 +1,37 @@
+@charset "utf-8";
+
+@use '../abstracts' as *;
+@use '../components' as *;
+
+/* l-header */
+/* ============================================ */
+.l-header{
+    background: $neutral-100 url(../img/kv.webp) no-repeat;
+    background-size: 100% auto;
+    &__logo{
+        text-align: center;
+        padding-top: vw(29);
+        span{
+            display: block;
+            font-size: vw(12);
+            font-weight: 500;
+            line-height: 1;
+            margin-top: vw(-2);
+        }
+    }
+    &__catch{
+        color: #000;
+        font-family: "Noto Serif JP", serif;
+        font-size: vw(24);
+        padding: 0 vw(24);
+        margin-top: vw(28);
+    }
+    &__txt{
+        color: $neutral-600;
+        font-family: "Noto Serif JP", serif;
+        font-size: vw(18);
+        text-align: center;
+         margin-top: vw(240);
+        line-height: 1.8;
+    }
+} //l-header
